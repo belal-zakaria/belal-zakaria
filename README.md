@@ -10,7 +10,7 @@ This interactive simulator illustrates possible lithium-ion transport pathways a
 
 [Launch the simulator](https://belal-zakaria.github.io/lfp-transport-simulator/) · [View the model and source code](https://github.com/belal-zakaria/lfp-transport-simulator)
 
-I developed the model and simulator independently, with AI assistance, building on published literature. The work is associated with a five-person Solid State Chemistry project at Warsaw University of Technology, where I was responsible for the sections on transport mechanisms and quantitative analysis. That work also included analysing the temperature dependence of lithium tracer diffusion in LiCoO₂.
+I developed the model and simulator independently, with AI assistance, as part of a five-person Solid State Chemistry project at Warsaw University of Technology, building on published literature. In the project I was responsible for the sections on transport mechanisms and quantitative analysis, which also included analysing the temperature dependence of lithium tracer diffusion in LiCoO₂.
 
 ## Battery testing and electrochemistry
 
@@ -21,4 +21,4 @@ I developed the model and simulator independently, with AI assistance, building 
 
 I co-authored a [study of magnetic ZIF-8 nanocomposites for pollutant removal and sensing](https://doi.org/10.1016/j.ijbiomac.2026.150699) in the *International Journal of Biological Macromolecules* (2026). I contributed to supervised synthesis and spectroscopy, organised experimental records and helped draft the introduction.
 
-[LinkedIn](https://www.linkedin.com/in/belal-zakaria) · [ORCID](https://orcid.org/0009-0004-1127-1225) · [Google Scholar](https://scholar.google.com/citations?user=s5PZuxQAAAAJ&hl=en)
+[Portfolio](https://belal-zakaria.github.io/) · [LinkedIn](https://www.linkedin.com/in/belal-zakaria) · [ORCID](https://orcid.org/0009-0004-1127-1225) · [Google Scholar](https://scholar.google.com/citations?user=s5PZuxQAAAAJ&hl=en)
