@@ -21,4 +21,4 @@ I developed the model and simulator independently, with AI assistance, as part o
 
 I co-authored a [study of magnetic ZIF-8 nanocomposites for pollutant removal and sensing](https://doi.org/10.1016/j.ijbiomac.2026.150699) in the *International Journal of Biological Macromolecules* (2026). I contributed to supervised synthesis and spectroscopy, organised experimental records and helped draft the introduction.
 
-[Portfolio](https://belal-zakaria.github.io/) · [LinkedIn](https://www.linkedin.com/in/belal-zakaria) · [ORCID](https://orcid.org/0009-0004-1127-1225) · [Google Scholar](https://scholar.google.com/citations?user=s5PZuxQAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Belal-Zakaria-2)
+[Portfolio](https://belal-zakaria.github.io/) · [LinkedIn](https://www.linkedin.com/in/belal-zakaria) · [ORCID](https://orcid.org/0009-0004-1127-1225) · [Google Scholar](https://scholar.google.com/citations?user=s5PZuxQAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Belal-Zakaria-2) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60371699100)
