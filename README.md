@@ -1,6 +1,6 @@
 # Belal Zakaria
 
-I’m a chemist and Erasmus Mundus i-MESC master’s student at Warsaw University of Technology, supported by an industrial scholarship from Umicore. My work connects battery testing with the study of ion transport in electrode materials.
+I am a chemist and Erasmus Mundus i-MESC master's student in Materials for Energy Storage and Conversion, supported by an Industrial Scholarship sponsored by Umicore.
 
 ## Featured project · Lithium transport in LiFePO₄
 
